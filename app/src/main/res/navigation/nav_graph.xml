@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/nav_graph"
+            app:startDestination="@id/messengerSelectionFragment">
+
+    <!-- Messenger selection -->
+    <fragment
+            android:id="@+id/messengerSelectionFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.MessengerSelectionFragment">
+
+        <action
+                android:id="@+id/action_messenger_to_slack"
+                app:destination="@id/slackSetupFragment" />
+        <!--
+        <action
+                android:id="@+id/action_messenger_to_email"
+                app:destination="@id/emailSetupFragment" />
+                -->
+    </fragment>
+
+
+
+    <!-- ####### Messenger setup ####### -->
+    <!-- Slack -->
+    <fragment
+            android:id="@+id/slackSetupFragment"
+            android:name="bachelor.le70494.scavenger.messengers.slack.fragments.SlackSetupFragment">
+        <action
+                android:id="@+id/action_slack_to_role"
+                app:destination="@id/roleSelectionFragment" />
+    </fragment>
+
+    <!-- Email
+    <fragment
+            android:id="@+id/emailSetupFragment"
+            android:name="bachelor.le70494.scavenger.messengers.email.fragments.EmailSetupFragment">
+        <action
+                ...
+    </fragment> -->
+    <!-- ############################### -->
+
+
+
+    <!-- Role selection -->
+    <fragment
+            android:id="@+id/roleSelectionFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.RoleSelectionFragment">
+        <action
+            android:id="@+id/action_role_to_sender"
+            app:destination="@id/imageHistoryFragment" />
+        <action
+            android:id="@+id/action_role_to_receiver"
+            app:destination="@id/cameraViewFragment" />
+    </fragment>
+
+    <!-- Sender mask -->
+    <fragment
+            android:id="@+id/imageHistoryFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.SenderFragment">
+        <action
+                android:id="@+id/action_history_to_settings"
+                app:destination="@id/senderSettingsFragment" />
+        <action
+                android:id="@+id/action_history_to_role_selection"
+                app:destination="@id/roleSelectionFragment" />
+    </fragment>
+
+    <!-- Sender Settings mask -->
+    <fragment
+            android:id="@+id/senderSettingsFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.SenderSettingsFragment">
+        <action
+                android:id="@+id/action_settings_to_history"
+                app:destination="@id/imageHistoryFragment" />
+    </fragment>
+
+    <!-- Receiver mask -->
+    <fragment
+            android:id="@+id/cameraViewFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.ReceiverFragment">
+        <action
+                android:id="@+id/action_camera_to_settings"
+                app:destination="@id/receiverSettingsFragment" />
+        <action
+                android:id="@+id/action_camera_to_role_selection"
+                app:destination="@id/roleSelectionFragment" />
+    </fragment>
+
+    <!-- Receiver Settings mask -->
+    <fragment
+            android:id="@+id/receiverSettingsFragment"
+            android:name="bachelor.le70494.scavenger.common.fragments.ReceiverSettingsFragment">
+        <action
+                android:id="@+id/action_settings_to_camera"
+                app:destination="@id/cameraViewFragment" />
+    </fragment>
+
+</navigation>

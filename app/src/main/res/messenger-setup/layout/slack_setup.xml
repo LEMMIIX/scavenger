@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:paddingTop="20dp"
+              android:paddingBottom="60dp"
+              android:fitsSystemWindows="true">
+
+    <!-- Header -->
+    <TextView
+            android:text="Slack Setup"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" android:id="@+id/header_sel_msg" android:textSize="24sp"
+    />
+
+    <!-- command channel id -->
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Command channel ID"/>
+
+    <EditText
+            android:id="@+id/edit_command_channel_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter command channel ID"
+            android:inputType="text"/>
+
+    <!-- image channel id -->
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Image channel ID"/>
+
+    <EditText
+            android:id="@+id/edit_image_channel_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter image channel ID"
+            android:inputType="text"/>
+
+    <!-- bot token -->
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bot token"/>
+
+    <EditText
+            android:id="@+id/edit_bot_token"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter bot token"
+            android:inputType="text"/>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:gravity="end"
+            android:layout_weight="1">
+        <Button
+                android:id="@+id/button_next"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="next"/>
+    </LinearLayout>
+
+</LinearLayout>

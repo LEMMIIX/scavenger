@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:paddingTop="20dp"
+              android:paddingBottom="60dp"
+              android:fitsSystemWindows="true">
+
+    <!-- Header -->
+    <TextView
+            android:text="Select device role"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" android:id="@+id/header_sel_msg" android:textSize="24sp"
+    />
+
+    <!-- device role buttons -->
+    <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:weightSum="2">
+
+        <!-- sender button -->
+        <Button
+                android:id="@+id/button_sender"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="controller" />
+
+        <!-- receiver button -->
+        <Button
+                android:id="@+id/button_receiver"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="camera" />
+    </LinearLayout>
+    <LinearLayout
+            android:id="@+id/button_layout"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="16dp">
+        <androidx.compose.ui.platform.ComposeView
+                android:id="@+id/receiver_id_setup_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
