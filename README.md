@@ -3,7 +3,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white)](#)
 [![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)](#)
 [![Slack](https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff)](#)
-[![Bachelor's Badge](https://custom-icon-badges.demolab.com/badge/Bachelor's_Thesis-green.svg?logo=graduation_hat)](#)
+[![Bachelor's Badge](https://custom-icon-badges.demolab.com/badge/Bachelor's_Thesis-green.svg?logo=graduation_hat)](Thesis_Lennart_Moeller.pdf)
 
 ## Abstract 
 
